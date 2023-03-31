@@ -27,7 +27,8 @@ There are two ways you can contribute using Github.
 
 ## Navigating the Documentation
 
-Content is located in a subfolder within `docs`.
+Guide content is located in a subfolder within `docs`.    
+API Reference endpoints are located in `reference`.
 
 ## Contributing
 
