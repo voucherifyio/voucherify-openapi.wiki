@@ -1,0 +1,1 @@
+In this section, we'll define the steps to contribute to our Guides.
