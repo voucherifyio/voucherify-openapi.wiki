@@ -1,1 +1,1 @@
-The Voucherify Documentation team receives contribution through Github
+The Voucherify Documentation team receives contribution through Github.
