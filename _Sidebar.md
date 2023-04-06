@@ -14,4 +14,4 @@
 [apireference]: https://github.com/voucherifyio/voucherify-openapi/wiki/Editing-API-Reference
 [guides]: https://github.com/voucherifyio/voucherify-openapi/wiki/Editing-Guides
 [reviewerguide]: https://github.com/voucherifyio/voucherify-openapi/wiki/Reviewer-Guide
-[sassdevlifecycle]: https://github.com/voucherifyio/voucherify-openapi/wiki/Software-Development-Life-Cycle
+[saasdevlifecycle]: https://github.com/voucherifyio/voucherify-openapi/wiki/Software-Development-Life-Cycle
