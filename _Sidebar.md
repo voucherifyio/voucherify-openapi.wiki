@@ -5,6 +5,7 @@
 ## Making Changes
 * [Editing API Reference][apireference]
 * [Editing Guides][guides]
+## Publishing Developer Documentation
 
 [wikihome]: https://github.com/voucherifyio/voucherify-openapi/wiki
 [startguide]: https://github.com/voucherifyio/voucherify-openapi/wiki/Contributor-Quick-Start-Guide
